@@ -8,8 +8,8 @@ Welcome to the Twist_DNA_Solid wiki!
 `pip install -r requirements.txt`  
 `pip install hydra_genetics`  
 `module add snakemake singularity slurm-drmaa`  
-`snakemake --notemp --profile slurm -s workflow/Snakefile -j 100 --use-singularity --singularity-args "-e \  
---cleanenv -B /projects -B /data"`  
+`snakemake --notemp --profile slurm -s workflow/Snakefile -j 100 --use-singularity \`  
+`--singularity-args "-e --cleanenv -B /projects -B /data"`  
 ### Key components of the pipeline
 * [workflow/Snakefile](https://github.com/genomic-medicine-sweden/Twist_DNA_Solid/blob/develop/workflow/Snakefile) - Imports selected modules from [hydra-genetics](https://github.com/hydra-genetics)  
 * [workflow/rules/common.smk](https://github.com/genomic-medicine-sweden/Twist_DNA_Solid/blob/develop/workflow/rules/common.smk) - Specifies the output files that we want to keep
