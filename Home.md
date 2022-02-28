@@ -6,7 +6,10 @@ Welcome to the Twist_DNA_Solid wiki!
 `python3.9 -m venv ~/Snakemake/venv/`  
 `source ~/Snakemake/venv/bin/activate`  
 `pip install -r requirements.txt`  
-`pip install hydra_genetics`  
+`pip install hydra_genetics`
+#Generate sample and unit files
+`hydra-genetics create-input-files -d path/dir1 -d path/dir2`
+#Run the pipeline
 `module add snakemake singularity slurm-drmaa`  
 `snakemake --notemp --profile slurm -s workflow/Snakefile -j 100 --restart-times 2 \`  
 `--use-singularity --singularity-args "-e --cleanenv -B /projects -B /data -B /beegfs-storage"`
