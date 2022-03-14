@@ -18,9 +18,9 @@ Welcome to the Twist_DNA_Solid wiki!
 `--use-singularity --singularity-args "-e --cleanenv -B /projects -B /data -B /beegfs-storage"`
 
 ### Modification needed if not run in Uppsala
-`Modify file paths in config/config.yaml`
-`Make your own profile`
-`Modify start command`
+`Modify file paths in config/config.yaml`  
+`Make your own profile`  
+`Modify start command`  
 
 ### Key components of the pipeline
 * [workflow/Snakefile](https://github.com/genomic-medicine-sweden/Twist_DNA_Solid/blob/develop/workflow/Snakefile) - Imports selected modules from [hydra-genetics](https://github.com/hydra-genetics)  
