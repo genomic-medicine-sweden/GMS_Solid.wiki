@@ -2,7 +2,7 @@ Welcome to the Twist_DNA_Solid wiki!
 
 ### Example of how to run the pipeline in Uppsala  
 `git clone https://github.com/genomic-medicine-sweden/Twist_DNA_Solid.git .`  
-`git checkout v0.1.3-alpha`  
+`git checkout v0.1.4-alpha`  
 `python3.9 -m venv ~/Snakemake/venv/`  
 `source ~/Snakemake/venv/bin/activate`  
 `pip install -r requirements.txt`  
