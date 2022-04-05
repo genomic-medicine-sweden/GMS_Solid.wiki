@@ -8,7 +8,7 @@ Welcome to the Twist_DNA_Solid wiki!
 `pip install -r requirements.txt`  
 `pip install hydra_genetics`   
 
-#Generate sample and unit files (modify tumor content values in samples.tsv after creation) 
+#Generate sample and unit files (modify tumor content values in samples.tsv after creation)  
 `hydra-genetics create-input-files -d path/dir1 -d path/dir2`
 
 #Run the pipeline   
