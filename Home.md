@@ -12,7 +12,7 @@ Welcome to the Twist_DNA_Solid wiki!
 `hydra-genetics create-input-files -d path/dir1 -d path/dir2`
 
 #Run the pipeline   
-`module add snakemake singularity slurm-drmaa`
+`module add snakemake singularity slurm-drmaa`  
 `snakemake --notemp --profile profiles/uppsala/ -s workflow/Snakefile`
 
 ### Modification needed if not run in Uppsala
