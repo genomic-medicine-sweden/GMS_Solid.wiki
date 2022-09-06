@@ -1,8 +1,11 @@
 Welcome to the Twist_DNA_Solid wiki!
 
+Detailed documentation can be found in this google document:
+[GMS Solid documentation](https://docs.google.com/document/d/1ht0VzB976dCdLEm9H1YfMJeiLJdIqW6wEWNhXj78P6o/edit#heading=h.tdceox13op5c)
+
 ### Example of how to run the pipeline in Uppsala  
 `git clone https://github.com/genomic-medicine-sweden/Twist_Solid.git .`  
-`git checkout v0.2.1-alpha`  
+`git checkout v0.2.3-alpha`  
 `python3.9 -m venv ~/Snakemake/venv/`  
 `source ~/Snakemake/venv/bin/activate`  
 `pip install -r requirements.txt`  
@@ -18,7 +21,8 @@ Welcome to the Twist_DNA_Solid wiki!
 ### Modification needed if not run in Uppsala
 `Modify file paths in config/config.yaml`  
 `Make your own profile`  
-`Modify start command`  
+`Modify start command`
+`Download reference files`  
 
 ### Key components of the pipeline
 * [workflow/Snakefile](https://github.com/genomic-medicine-sweden/Twist_DNA_Solid/blob/develop/workflow/Snakefile) - Imports selected modules from [hydra-genetics](https://github.com/hydra-genetics)  
