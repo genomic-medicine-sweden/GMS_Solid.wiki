@@ -1,7 +1,7 @@
 Welcome to the Twist_DNA_Solid wiki!
 
 Detailed documentation can be found in this google document:  
-[GMS Solid documentation](https://docs.google.com/document/d/1ht0VzB976dCdLEm9H1YfMJeiLJdIqW6wEWNhXj78P6o/edit#heading=h.tdceox13op5c)
+**[GMS Solid documentation]**(https://docs.google.com/document/d/1ht0VzB976dCdLEm9H1YfMJeiLJdIqW6wEWNhXj78P6o/edit#heading=h.tdceox13op5c)
 
 ### Example of how to run the pipeline in Uppsala  
 `git clone https://github.com/genomic-medicine-sweden/Twist_Solid.git .`  
