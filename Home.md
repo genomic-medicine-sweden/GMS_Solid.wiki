@@ -19,10 +19,10 @@ Detailed documentation can be found in this google document:
 `snakemake --notemp --profile profiles/uppsala/ -s workflow/Snakefile`
 
 ### Modification needed if not run in Uppsala
-`Modify file paths in config/config.yaml`  
-`Make your own profile`  
-`Modify start command`  
-`Download reference files`  
+#Modify file paths in config/config.yaml  
+#Make your own profile    
+#Modify start command  
+#Download reference files  
 
 ### Key components of the pipeline
 * [workflow/Snakefile](https://github.com/genomic-medicine-sweden/Twist_DNA_Solid/blob/develop/workflow/Snakefile) - Imports selected modules from [hydra-genetics](https://github.com/hydra-genetics)  
