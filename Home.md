@@ -21,7 +21,7 @@ Detailed documentation can be found in this google document:
 ### Modification needed if not run in Uppsala
 `Modify file paths in config/config.yaml`  
 `Make your own profile`  
-`Modify start command`
+`Modify start command`  
 `Download reference files`  
 
 ### Key components of the pipeline
