@@ -15,7 +15,7 @@ Detailed documentation can be found in this google document:
 `hydra-genetics create-input-files -d path/dir1 -d path/dir2`
 
 #Run the pipeline   
-`module add snakemake slurm-drmaa`  
+`module add singularity slurm-drmaa`  
 `snakemake --notemp --profile profiles/uppsala/ -s workflow/Snakefile`
 
 ### Modification needed if not run in Uppsala
