@@ -5,7 +5,7 @@ Detailed documentation can be found in this google document:
 
 ### Example of how to run the pipeline in Uppsala  
 `git clone https://github.com/genomic-medicine-sweden/Twist_Solid.git .`  
-`git checkout v0.2.3-validation`  
+`git checkout v0.3.0`  
 `python3.9 -m venv ~/Snakemake/venv/`  
 `source ~/Snakemake/venv/bin/activate`  
 `pip install -r requirements.txt`  
