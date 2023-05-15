@@ -9,7 +9,6 @@ Detailed documentation can be found in this google document:
 `python3.9 -m venv ~/Snakemake/venv/`  
 `source ~/Snakemake/venv/bin/activate`  
 `pip install -r requirements.txt`  
-`pip install hydra_genetics`   
 
 #Generate sample and unit files (modify tumor content values in samples.tsv after creation)  
 `hydra-genetics create-input-files -d path/dir1 -d path/dir2`
